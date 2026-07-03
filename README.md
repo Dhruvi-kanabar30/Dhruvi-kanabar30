@@ -4,8 +4,8 @@
 
 <p align="left">
   I'm Dhruvi Kanabar, a Computer Engineering student passionate about coding, problem-solving, and building real-world skills.<br><br>
-  - 🔭 Currently working on: <b>DSA, C++, Web Development, Data Science</b><br>
-  - 📚 Learning: <b>DSA daily + exploring Data Science fundamentals</b><br>
+  - 🔭 Currently working on: <b>DSA, C++, AIML</b><br>
+  - 📚 Learning: <b>DSA daily + exploring RAG, Agentic AI </b><br>
   - 🎯 Goal: Build a strong career in <b>Data Science</b><br>
 </p>
 
